@@ -1,0 +1,50 @@
+
+@font-face {
+  font-family: 'inter';
+  src: url('Inter.ttf') format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+body{
+		font-family: 'inter', sans-serif;
+ }
+.textos{
+    display: flex; 
+    text-align: center;
+    justify-content: center;
+    max-height: 20%;
+    flex-direction: column;
+    background-color: #ECEEF1;
+}
+.sites{
+    background-color: #FFFFFF;
+    text-align: center;
+    text-decoration: none;
+}
+.redesocial{
+    display: flex;
+    justify-content: center;
+    
+}
+#paginainicial{
+    background-color: #ECEEF1;
+    justify-content: center;
+    
+}
+.rodape{
+    display: flex;
+    background-color:  #D9D9D9;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    flex-direction: column;
+    padding-right: 70%;
+    width: 40%;
+    justify-content: space-between;
+    
+
+}
+.qrcode{
+    height: auto;
+}
+
